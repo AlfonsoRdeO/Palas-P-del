@@ -81,6 +81,10 @@ body {
   margin-bottom: 15px;
 }
 
+.presentacion-texto .btn {
+  margin-top: 15px;
+}
+
 /* INFO */
 .info {
   text-align: center;
@@ -194,6 +198,52 @@ body {
   opacity: 0.9;
 }
 
+/* NEWSLETTER */
+.newsletter {
+  text-align: center;
+  padding: 40px 20px;
+  background: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+.newsletter h2 {
+  margin-bottom: 12px;
+}
+
+.newsletter p {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 450px;
+  margin: 25px auto 0;
+}
+
+.newsletter-form label {
+  width: 100%;
+  font-weight: 500;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  font-family: var(--fuente);
+}
+
+.newsletter-form button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--fuente);
+}
+
 /* FOOTER */
 .footer {
   background: var(--color-pie);
@@ -203,11 +253,10 @@ body {
 }
 
 .footer-contenido {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 30px;
-  max-width: 900px;
+  max-width: 1000px;
   margin: 0 auto 25px;
   text-align: center;
 }
@@ -257,7 +306,15 @@ body {
   }
 
   .footer-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
     flex-direction: column;
     align-items: center;
+  }
+
+  .newsletter-form input {
+    width: 100%;
   }
 }
